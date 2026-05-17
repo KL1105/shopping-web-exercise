@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Webt</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+
+    @media (max-width: 400px) {
+        .row {
+        flex-direction: column;
+    }
+  }
+    @media (max-width: 992px) {
+        .custom-navbar {
+            background-color: lightgreen;
+        }
+    }
+
+    @media (max-width: 576px) {
+        .custom-navbar {
+            background-color: lightcoral;
+        }
+    }
+    .custom-navbar {
+        background-color: #e3f2fd;
+    }
+
+    .custom-navbar .nav-link {
+        color: #000;
+        transition: 0.3s;
+    }
+
+    .custom-navbar .nav-link:hover {
+        color: white;
+        background-color: #0d6efd;
+        border-radius: 5px;
+    }
+    
+    .product-img {
+        
+        width: 250px;
+        height: 125px;
+        object-fit: cover;
+    }
+
+    </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="col-sm-12 col-md-6 col-lg-4">
+        <img src="shopping.jpg" alt="shopping image here">
+    </div>
+  </div>
+</div>
+
+<nav class="navbar navbar-expand-lg custom-navbar">
+  <a class="navbar-brand" href="#">Navbar</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+    <div class="navbar-nav">
+      <a class="nav-item nav-link active" href="#">Home</a>
+      <a class="nav-item nav-link" href="#">Categories</a>
+      <a class="nav-item nav-link" href="#">About Us</a>
+      <a class="nav-item nav-link" href="#">Contact Us</a>
+    </div>
+  </div>
+</nav>
+
+<div class="row">
+    <div class="col-sm-12 col-md-6 col-lg-4">
+        <div class="card" style="width: 18rem;">
+        <img src="headphones.jpg" class="card-img-top product-img" alt="Product 1 headphones">
+            <div class="card-body">
+            <p class="card-text">Headphones<br>$50.00</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-sm-12 col-md-6 col-lg-4">
+        <div class="card" style="width: 18rem;">
+        <img src="camera.jpg" class="card-img-top product-img" alt="Product 2 camera">
+            <div class="card-body">
+            <p class="card-text">Walnut<br>$7775.00</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-sm-12 col-md-6 col-lg-4">
+        <div class="card" style="width: 18rem;">
+        <img src="walnut.jpg" class="card-img-top product-img" alt="Product 3 walnut">
+            <div class="card-body">
+            <p class="card-text">Walnut<br>$65.00</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card-footer">
+    <footer>Last updated 3 mins ago</footer>
+</div>
+  
+</body>
+</html>
